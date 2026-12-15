@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.6] — 2026-12-14
+
+### Changed
+- Test and release maintenance only; extension runtime behavior is unchanged.
+  Playwright is pinned to 1.65.3, `actions/setup-node` to 7.2.0,
+  `softprops/action-gh-release` to 3.0.5, and `github/codeql-action` to 4.39.5.
+
 ## [1.3.5] — 2026-11-27
 
 ### Fixed
@@ -378,7 +385,8 @@ pipeline.
 Initial public release with tag-based highlighting in the ChatGPT
 sidebar.
 
-[Unreleased]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.3.6...HEAD
+[1.3.6]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.3.5...v1.3.6
 [1.2.0]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.1.3...v1.2.0
 [1.1.3]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/D0n9X1n/chatgpt-tag-highlighter/compare/v1.1.1...v1.1.2
